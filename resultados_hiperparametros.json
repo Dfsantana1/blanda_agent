@@ -1,0 +1,178 @@
+[
+  {
+    "config_id": 1,
+    "config": {
+      "hidden_sizes": [
+        64,
+        32
+      ],
+      "dropout_rate": 0.0,
+      "activation": "relu",
+      "lr": 0.001,
+      "epochs": 100
+    },
+    "metricas": {
+      "MSE": 703252480.0,
+      "MAE": 20251.197265625,
+      "RMSE": 26518.90797148329,
+      "R2": 0.3344321846961975,
+      "MAPE": "530.50415"
+    },
+    "best_val_loss": 0.06551049696281552
+  },
+  {
+    "config_id": 2,
+    "config": {
+      "hidden_sizes": [
+        128,
+        64,
+        32
+      ],
+      "dropout_rate": 0.2,
+      "activation": "relu",
+      "lr": 0.001,
+      "epochs": 150
+    },
+    "metricas": {
+      "MSE": 659813056.0,
+      "MAE": 18711.708984375,
+      "RMSE": 25686.826506986028,
+      "R2": 0.37554383277893066,
+      "MAPE": "324.5852"
+    },
+    "best_val_loss": 0.0647435518912971
+  },
+  {
+    "config_id": 3,
+    "config": {
+      "hidden_sizes": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "dropout_rate": 0.3,
+      "activation": "relu",
+      "lr": 0.0005,
+      "epochs": 200
+    },
+    "metricas": {
+      "MSE": 644726784.0,
+      "MAE": 18324.19140625,
+      "RMSE": 25391.470693916097,
+      "R2": 0.38982170820236206,
+      "MAPE": "306.12408"
+    },
+    "best_val_loss": 0.06322088465094566
+  },
+  {
+    "config_id": 4,
+    "config": {
+      "hidden_sizes": [
+        128,
+        64,
+        32
+      ],
+      "dropout_rate": 0.2,
+      "activation": "tanh",
+      "lr": 0.001,
+      "epochs": 150
+    },
+    "metricas": {
+      "MSE": 632998656.0,
+      "MAE": 18666.357421875,
+      "RMSE": 25159.464541201985,
+      "R2": 0.4009213447570801,
+      "MAPE": "370.43774"
+    },
+    "best_val_loss": 0.062003315426409245
+  },
+  {
+    "config_id": 5,
+    "config": {
+      "hidden_sizes": [
+        128,
+        64,
+        32
+      ],
+      "dropout_rate": 0.2,
+      "activation": "elu",
+      "lr": 0.001,
+      "epochs": 150
+    },
+    "metricas": {
+      "MSE": 631687104.0,
+      "MAE": 19465.890625,
+      "RMSE": 25133.386242207795,
+      "R2": 0.40216267108917236,
+      "MAPE": "578.0194"
+    },
+    "best_val_loss": 0.06299066357314587
+  },
+  {
+    "config_id": 6,
+    "config": {
+      "hidden_sizes": [
+        256,
+        256,
+        128,
+        64
+      ],
+      "dropout_rate": 0.4,
+      "activation": "relu",
+      "lr": 0.0005,
+      "epochs": 200
+    },
+    "metricas": {
+      "MSE": 654071808.0,
+      "MAE": 19386.330078125,
+      "RMSE": 25574.827624052523,
+      "R2": 0.38097745180130005,
+      "MAPE": "502.92578"
+    },
+    "best_val_loss": 0.06337961321696639
+  },
+  {
+    "config_id": 7,
+    "config": {
+      "hidden_sizes": [
+        512,
+        256
+      ],
+      "dropout_rate": 0.3,
+      "activation": "relu",
+      "lr": 0.001,
+      "epochs": 150
+    },
+    "metricas": {
+      "MSE": 681217792.0,
+      "MAE": 19508.5,
+      "RMSE": 26100.149271603794,
+      "R2": 0.3552861213684082,
+      "MAPE": "408.7548"
+    },
+    "best_val_loss": 0.06741949962452054
+  },
+  {
+    "config_id": 8,
+    "config": {
+      "hidden_sizes": [
+        128,
+        128,
+        64
+      ],
+      "dropout_rate": 0.25,
+      "activation": "relu",
+      "lr": 0.0008,
+      "epochs": 180
+    },
+    "metricas": {
+      "MSE": 676719808.0,
+      "MAE": 18803.623046875,
+      "RMSE": 26013.838778619353,
+      "R2": 0.3595430850982666,
+      "MAPE": "332.26117"
+    },
+    "best_val_loss": 0.06199327390640974
+  }
+]
